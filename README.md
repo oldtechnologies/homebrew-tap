@@ -1,7 +1,7 @@
 # Old Technologies Homebrew Tap
 
-Install [Sifony](https://github.com/oldtecky/sifony):
+Install [Sifony](https://github.com/oldtechnologies/sifony):
 
 ```bash
-brew install oldtecky/tap/sifony
+brew install oldtechnologies/tap/sifony
 ```
