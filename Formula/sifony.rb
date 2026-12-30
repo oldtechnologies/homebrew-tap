@@ -1,20 +1,20 @@
 class Sifony < Formula
-  desc "One memory for all your AI agents — local CLI and MCP server"
+  desc "Manages context for your agents - free, local, zero tokens"
   homepage "https://github.com/oldtechnologies/sifony"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/oldtechnologies/sifony/releases/download/v0.2.1/sifony-macos-arm64.tar.gz"
-      sha256 "f139a8fef36bfb16962ec11cf9d8bdda58dcb4e4f486de35fa150596b55a9ac3"
+      url "https://github.com/oldtechnologies/sifony/releases/download/v0.2.2/sifony-macos-arm64.tar.gz"
+      sha256 "309cbbb9954b88f57660fd8fb0257c0767e360270d3421fc58f55b96bfbbe762"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/oldtechnologies/sifony/releases/download/v0.2.1/sifony-linux-x86_64.tar.gz"
-      sha256 "092b09dfc0eda15dd97ad4a148408fb3be6a5b3c290142fc5d3039cd8dbc9cee"
+      url "https://github.com/oldtechnologies/sifony/releases/download/v0.2.2/sifony-linux-x86_64.tar.gz"
+      sha256 "611c80e623b12b0ee4700cd24a402183543f90b7e03bfb7132a5883aba8ebabf"
     end
   end
 
